@@ -1,4 +1,4 @@
-# RabTech Academy — Task 03: Responsive Mobile UI
+# Responsive Mobile UI
 
 A Flutter application for the **Responsive Mobile UI & Custom Component Architecture** task.
 
